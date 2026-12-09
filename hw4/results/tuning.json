@@ -1,0 +1,117 @@
+{
+  "fit_id": "cba17821bf7b509a97457c76c02149d2e567906325547ed9a3a7d9cf5d8096e0",
+  "gepa": {
+    "instruction": "# Rulebook\n1 = Inputs contain \"установи\", \"добавь\", \"установи событие\", or \"установи будильник\".\n2 = Inputs contain \"ваш расписание\", \"дата\", or \"будет\".\n3 = Inputs contain \"добавь\", \"добавить\", \"установить\", or \"добавить напоминание\".\n4 = Inputs contain \"день\", \"дни\", \"день рождение\", \"день рождения\", \"фестиваль\", \"выходной\", \"вечер\", \"ужин\" or \"запланировать\".\n\n## Examples\n## Example 1\n## Inputs\nразбуди меня в этот раз\n\n## Expected Digit\n1\n\n## Russian Example\nустанови будильник для меня на восемь утра\n\n## Feedback\nExpected label 1. Parsed label: 1. The first line must be just the digit.\n\n## Example 2\n## Inputs\nв моём календаре есть какие-нибудь дни рождения\n\n## Expected Digit\n3\n\n## Russian Example\nустанови событие день рождение на среду\n\n## Feedback\nExpected label 3. Parsed label: 3. The first line must be just the digit.\n\n## Example 3\n## Inputs\nдобавь стрижку в список моих встреч на субботу после обеда в четыре часа\n\n## Expected Digit\n3\n\n## Russian Example\nдобавь стрижку в список моих встреч на субботу после обеда в четыре часа\n\n## Feedback\nExpected label 3. Parsed label: 3. The first line must be just the digit.\n\n## Example 4\n## Inputs\nзатем нажми ок\n\n## Expected Digit\n2\n\n## Russian Example\nзатем нажми ок\n\n## Feedback\nExpected label 2. Parsed label: 2. The first line must be just the digit.",
+    "best_index": 5,
+    "candidates": [
+      {
+        "instruction": "Identify the user's intent in a Russian voice assistant command. 1 = set or change an alarm. 2 = ask about existing alarms. 3 = add an event or reminder. 4 = ask about the schedule or existing reminders. Write only one digit on the first line. You may explain your decision below if necessary."
+      },
+      {
+        "instruction": "Rulebook:\n\n1. If the input contains \"поставь\", \"установи\", \"добавь\", \"добавить\", \"добавить мероприятие\", \"добавить событие\", \"добавить напоминание\", \"добавить будильник\", \"добавить расписание\", \"добавить расписание\", \"добавить расписание\", then output 1 (set or change an alarm).\n2. If the input contains \"добавить событие\", \"добавить событие\", \"добавить мероприятие\", \"добавить мероприятие\", then output 3 (add an event or reminder).\n3. If the input contains \"встреча\", \"получить встречу\", \"получить мероприятия\", \"получить события\", \"получить расписание\", \"получить расписание\", then output 2 (ask about existing alarms or reminders).\n4. If the input contains \"получить\", \"получить расписание\", \"получить расписание\", then output 4 (ask about the schedule or existing reminders).\n\nExamples:\n\n# Example 1\n## Inputs\nзапланируй пожалуйста мероприятие на десять утра через месяц и два дня чтобы устроить гаражную распродажу в моём доме\n\n## Generated Outputs\n3\n\n## Russian Example\nДобавьте мероприятие на десять утра через месяц и два дня для гаражной распродажи в моём доме.\n\n## Expected Label\n3\n\n# Example 2\n## Inputs\nпожалуйста установи встречу с анжеликой на три часа дня во вторник\n\n## Generated Outputs\n1\n\n## Russian Example\nПожалуйста, установите встречу с Анжеликой на три часа дня во вторник.\n\n## Expected Label\n1\n\n# Example 3\n## Inputs\nне мог бы ты сказать какие будильники я поставил\n\n## Generated Outputs\n1\n\n## Russian Example\nНе мог бы ты сказать какие будильники я поставил?\n\n## Expected Label\n1\n\n# Example 4\n## Inputs\nкакие будильники установлены дома\n\n## Generated Outputs\n2\n\n## Russian Example\nКакие будильники установлены дома?\n\n## Expected Label\n2"
+      },
+      {
+        "instruction": "1: Set or change an alarm.  \n2: Ask about existing alarms.  \n3: Add an event or reminder.  \n4: Ask about the schedule or existing reminders.  \n\n# Examples:\n## Inputs: какие будильники я поставил\n## Feedback: Expected label 2. Parsed label: 1. The first line must be just the digit.\n## Outputs: 2\n\n## Inputs: поставь мне будильник на завтра\n## Feedback: Expected label 1. Parsed label: 1. The first line must be just the digit.\n## Outputs: 1\n\n## Inputs: дай мне настроить будильник\n## Feedback: Expected label 1. Parsed label: 1. The first line must be just the digit.\n## Outputs: 1\n\n## Inputs: пожалуйста заведи будильник для меня\n## Feedback: Expected label 1. Parsed label: 1. The first line must be just the digit.\n## Outputs: 1"
+      },
+      {
+        "instruction": "Identify the user's intent in a Russian voice assistant command. 1 = set or change an alarm. 2 = ask about existing alarms. 3 = add an event or reminder. 4 = ask about the schedule or existing reminders. Write only one digit on the first line. You may explain your decision below if necessary.\n\n# Example 1\n## Inputs\nразбуди меня в этот раз\n\n## Expected Digit\n1\n\n## Russian Example\nустанови будильник для меня на восемь утра\n\n## Feedback\nExpected label 1. Parsed label: 1. The first line must be just the digit.\n\n# Example 2\n## Inputs\nустанови будильник для меня на восемь утра\n\n## Expected Digit\n1\n\n## Russian Example\nв моём календаре есть какие-нибудь дни рождения\n\n## Feedback\nExpected label 2. Parsed label: 3. The first line must be just the digit.\n\n# Example 3\n## Inputs\nв моём календаре есть какие-нибудь дни рождения\n\n## Expected Digit\n4\n\n## Russian Example\nустанови событие день рождение на среду\n\n## Feedback\nExpected label 3. Parsed label: 1. The first line must be just the digit.\n\n# Example 4\n## Inputs\nустанови событие день рождение на среду\n\n## Expected Digit\n3\n\n## Russian Example\nустанови событие день рождение на среду\n\n## Feedback\nExpected label 4. Parsed label: 3. The first line must be just the digit."
+      },
+      {
+        "instruction": "Rulebook:\n1 - set or change an alarm\n2 - ask about existing alarms\n3 - add an event or reminder\n4 - ask about the schedule or existing reminders\n\n# Example 5\n## Inputs\nкакие будильники у меня запланированы на завтра\n\n## Feedback\nExpected label 2. Parsed label: 3. The first line must be just the digit.\n\n# Example 6\n## Inputs\nсегодня выходной\n\n## Feedback\nExpected label 4. Parsed label: 1. The first line must be just the digit.\n\n# Example 7\n## Inputs\nсколько калорий я сжег между тремя и пятью сегодня\n\n## Feedback\nExpected label 4. Parsed label: 3. The first line must be just the digit.\n\n# Example 8\n## Inputs\nс кем моя встреча\n\n## Feedback\nExpected label 4. Parsed label: 1. The first line must be just the digit."
+      },
+      {
+        "instruction": "# Rulebook\n1 = Inputs contain \"установи\", \"добавь\", \"установи событие\", or \"установи будильник\".\n2 = Inputs contain \"ваш расписание\", \"дата\", or \"будет\".\n3 = Inputs contain \"добавь\", \"добавить\", \"установить\", or \"добавить напоминание\".\n4 = Inputs contain \"день\", \"дни\", \"день рождение\", \"день рождения\", \"фестиваль\", \"выходной\", \"вечер\", \"ужин\" or \"запланировать\".\n\n## Examples\n## Example 1\n## Inputs\nразбуди меня в этот раз\n\n## Expected Digit\n1\n\n## Russian Example\nустанови будильник для меня на восемь утра\n\n## Feedback\nExpected label 1. Parsed label: 1. The first line must be just the digit.\n\n## Example 2\n## Inputs\nв моём календаре есть какие-нибудь дни рождения\n\n## Expected Digit\n3\n\n## Russian Example\nустанови событие день рождение на среду\n\n## Feedback\nExpected label 3. Parsed label: 3. The first line must be just the digit.\n\n## Example 3\n## Inputs\nдобавь стрижку в список моих встреч на субботу после обеда в четыре часа\n\n## Expected Digit\n3\n\n## Russian Example\nдобавь стрижку в список моих встреч на субботу после обеда в четыре часа\n\n## Feedback\nExpected label 3. Parsed label: 3. The first line must be just the digit.\n\n## Example 4\n## Inputs\nзатем нажми ок\n\n## Expected Digit\n2\n\n## Russian Example\nзатем нажми ок\n\n## Feedback\nExpected label 2. Parsed label: 2. The first line must be just the digit."
+      }
+    ],
+    "dev_scores": [
+      0.45,
+      0.4,
+      0.25,
+      0.4,
+      0.0,
+      0.5
+    ],
+    "metric_calls": 160,
+    "wall_s": 60.39914887500345,
+    "usage": {
+      "task": {
+        "input_tokens": 48046,
+        "output_tokens": 1177,
+        "wall_s": 23.49020470387768,
+        "requests": 160
+      },
+      "reflection": {
+        "input_tokens": 2349,
+        "output_tokens": 1691,
+        "wall_s": 36.8834662510053,
+        "requests": 5
+      }
+    }
+  },
+  "cascade": {
+    "choice": {
+      "threshold": 0.5353498419906841,
+      "correct": 15,
+      "routed": 8
+    },
+    "options": [
+      {
+        "threshold": 0.0,
+        "correct": 10,
+        "routed": 0
+      },
+      {
+        "threshold": 0.0008825064965503217,
+        "correct": 10,
+        "routed": 0
+      },
+      {
+        "threshold": 0.35024697493008883,
+        "correct": 11,
+        "routed": 1
+      },
+      {
+        "threshold": 0.3975611601870746,
+        "correct": 12,
+        "routed": 2
+      },
+      {
+        "threshold": 0.4571651330818798,
+        "correct": 13,
+        "routed": 3
+      },
+      {
+        "threshold": 0.4648098826548071,
+        "correct": 14,
+        "routed": 4
+      },
+      {
+        "threshold": 0.5160589326876112,
+        "correct": 13,
+        "routed": 5
+      },
+      {
+        "threshold": 0.5198763653254281,
+        "correct": 13,
+        "routed": 6
+      },
+      {
+        "threshold": 0.5302157407386757,
+        "correct": 14,
+        "routed": 7
+      },
+      {
+        "threshold": 0.5353498419906841,
+        "correct": 15,
+        "routed": 8
+      }
+    ],
+    "wall_s": 4.956909291999182,
+    "calls": {
+      "input_tokens": 2306,
+      "output_tokens": 80,
+      "wall_s": 4.95339671203692,
+      "requests": 40
+    }
+  }
+}
