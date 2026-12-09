@@ -1,0 +1,278 @@
+[
+  {
+    "ids": [
+      "9175",
+      "612",
+      "2166",
+      "5475"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "9db012fad0967c307a4916570153aa20f0f8db12003422896516ba80ca124284",
+    "load": {
+      "global_requests": 120,
+      "global_workers": 39,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T10:00:29.064221+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "{\"labels\":[1,3,4]}",
+    "input_tokens": 154,
+    "output_tokens": 10,
+    "estimated_usage": false,
+    "queue_s": 1.018057,
+    "fingerprint": "fp_d52c119e7d",
+    "finish": "stop",
+    "wall_s": 7.754440875010914,
+    "window": "day"
+  },
+  {
+    "ids": [
+      "3695",
+      "7380",
+      "8667",
+      "8245"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "6a63a1693172ccf5555ad215ffb868af4cefb0765ab1c87512b3187c5cc49e1a",
+    "load": {
+      "global_requests": 106,
+      "global_workers": 38,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T10:00:50.181258+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw": "{\"labels\":[1, 2, 3, 4]}",
+    "input_tokens": 156,
+    "output_tokens": 15,
+    "estimated_usage": false,
+    "queue_s": 0.313851,
+    "fingerprint": "fp_3098870b57",
+    "finish": "stop",
+    "wall_s": 6.572633208998013,
+    "window": "day"
+  },
+  {
+    "ids": [
+      "8968",
+      "8867",
+      "7655",
+      "5122"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "f82246c79ef05594747f50abb35f05f8e6b5bc93466f2a0a9e82af2608f2992c",
+    "load": {
+      "global_requests": 106,
+      "global_workers": 38,
+      "model_workers": 5,
+      "model_queued_tokens": 512.0,
+      "model_eta_s": 46
+    },
+    "start_utc": "2026-12-09T10:00:57.207858+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw": "{\"labels\":[1,2,3,4]}",
+    "input_tokens": 147,
+    "output_tokens": 12,
+    "estimated_usage": false,
+    "queue_s": 3.482639,
+    "fingerprint": "fp_c946870e7d",
+    "finish": "stop",
+    "wall_s": 9.969976958003826,
+    "window": "day"
+  },
+  {
+    "ids": [
+      "3161",
+      "1646",
+      "8825",
+      "3771"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "51ca8217451417c1dfc160cfd1630faebe1bdddc4a65af4d4cfc9334c8dbf802",
+    "load": {
+      "global_requests": 82,
+      "global_workers": 39,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T10:56:54.177323+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw": "{\"labels\":[1, 2, 3, 4]}",
+    "input_tokens": 142,
+    "output_tokens": 15,
+    "estimated_usage": false,
+    "queue_s": 2.023486,
+    "fingerprint": "fp_3098870b57",
+    "finish": "stop",
+    "wall_s": 9.13232400000561,
+    "window": "day",
+    "previous_network_failures": [
+      {
+        "start_utc": "2026-12-09T10:04:07.717435+00:00",
+        "attempts": [
+          {
+            "network_error": "SSLError"
+          }
+        ],
+        "wall_s": 0.019710041000507772,
+        "load": {
+          "snapshot_error": "SSLError"
+        }
+      }
+    ]
+  },
+  {
+    "ids": [
+      "9121",
+      "7170",
+      "4776",
+      "7851"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "2d327923ae6050b14c4acd51c2ae997f78f5f1860e068ce2b780aac0f0d8b2b8",
+    "load": {
+      "global_requests": 82,
+      "global_workers": 39,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T10:57:03.665127+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "{\"labels\":[1, 3, 4]}",
+    "input_tokens": 141,
+    "output_tokens": 12,
+    "estimated_usage": false,
+    "queue_s": 0.689485,
+    "fingerprint": "fp_d52c119e7d",
+    "finish": "stop",
+    "wall_s": 6.935872791000293,
+    "window": "day",
+    "previous_network_failures": [
+      {
+        "start_utc": "2026-12-09T10:04:07.772389+00:00",
+        "attempts": [
+          {
+            "network_error": "SSLError"
+          }
+        ],
+        "wall_s": 0.02164216700475663,
+        "load": {
+          "snapshot_error": "SSLError"
+        }
+      }
+    ]
+  },
+  {
+    "ids": [
+      "4930",
+      "7762",
+      "861",
+      "7319"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "json",
+    "request_sha256": "7984e5678b589791ae3428474ec8ce9fd40565c95915c53559dcd826ce226e28",
+    "load": {
+      "global_requests": 82,
+      "global_workers": 39,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T10:57:22.520131+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw": "{\"labels\":[1,2,3,4]}",
+    "input_tokens": 125,
+    "output_tokens": 12,
+    "estimated_usage": false,
+    "queue_s": 0.494445,
+    "fingerprint": "fp_c946870e7d",
+    "finish": "stop",
+    "wall_s": 6.608773208005005,
+    "window": "day",
+    "previous_network_failures": [
+      {
+        "start_utc": "2026-12-09T10:04:07.920449+00:00",
+        "attempts": [
+          {
+            "network_error": "SSLError"
+          }
+        ],
+        "wall_s": 0.1200327910046326,
+        "load": {
+          "snapshot_error": "SSLError"
+        }
+      }
+    ]
+  }
+]

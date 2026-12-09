@@ -1,0 +1,16 @@
+{
+  "source": "https://openrouter.ai/api/v1/models",
+  "retrieved_utc": "2026-12-09T09:48:54.560496+00:00",
+  "prices": {
+    "koboldcpp/Llama-3.2-3B-Instruct": {
+      "catalog_id": "meta-llama/llama-3.2-3b-instruct",
+      "usd_per_input_token": "0.00000005",
+      "usd_per_output_token": "0.00000033"
+    },
+    "koboldcpp/Qwen4-35B-A3B": {
+      "catalog_id": "qwen/qwen4-35b-a3b",
+      "usd_per_input_token": "0.000000024",
+      "usd_per_output_token": "0.000000144"
+    }
+  }
+}

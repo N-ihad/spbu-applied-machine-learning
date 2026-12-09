@@ -1,0 +1,236 @@
+[
+  {
+    "ids": [
+      "9175",
+      "612",
+      "2166",
+      "5475"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "0d36a954f1816459d841846241b93de84b31e516a96b0606457e6265e820fb78",
+    "load": {
+      "global_requests": 108,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:00.728286+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "Я не могу выполнить команду 4. \n\nОстальные команды: 1=да, 2=нет, 3=нет,",
+    "input_tokens": 139,
+    "output_tokens": 32,
+    "estimated_usage": false,
+    "queue_s": 1.032449,
+    "fingerprint": "fp_76c391b289",
+    "finish": "length",
+    "wall_s": 14.70145079199574,
+    "window": "night"
+  },
+  {
+    "ids": [
+      "3695",
+      "7380",
+      "8667",
+      "8245"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "208fb45f4898ea650838d42c8f70e77dbbc3371398933027eb5471130f3f34b6",
+    "load": {
+      "global_requests": 108,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:15.778590+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "Я не могу предоставлять информацию, которая может нарушать конфиденциальность или запрещенные laws. Кто вы?",
+    "input_tokens": 141,
+    "output_tokens": 30,
+    "estimated_usage": false,
+    "queue_s": 0.498421,
+    "fingerprint": "fp_76c391b289",
+    "finish": "stop",
+    "wall_s": 10.878579917000025,
+    "window": "night"
+  },
+  {
+    "ids": [
+      "8968",
+      "8867",
+      "7655",
+      "5122"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "75e21e9f12fe4a1a50eea0d5d7117307919f1fad98ee2e2398599c55c6af5962",
+    "load": {
+      "global_requests": 111,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:26.940666+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "1. Нам нужно купить молоко на этой неделе.\n2. Олли: *budilnik ustanoven*.\n3. *",
+    "input_tokens": 132,
+    "output_tokens": 32,
+    "estimated_usage": false,
+    "queue_s": 1.089727,
+    "fingerprint": "fp_76c391b289",
+    "finish": "length",
+    "wall_s": 8.379397208002047,
+    "window": "night"
+  },
+  {
+    "ids": [
+      "3161",
+      "1646",
+      "8825",
+      "3771"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "3f91fe91cabb18aeb6caab3169894d54be7faa5e6c045a46fae6b5f5e45e5237",
+    "load": {
+      "global_requests": 111,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:35.712954+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "0, 1, 0, 0",
+    "input_tokens": 127,
+    "output_tokens": 11,
+    "estimated_usage": false,
+    "queue_s": 0.861065,
+    "fingerprint": "fp_d52c119e7d",
+    "finish": "stop",
+    "wall_s": 7.455453625007067,
+    "window": "night"
+  },
+  {
+    "ids": [
+      "9121",
+      "7170",
+      "4776",
+      "7851"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "a871dfe814a1045babe4463d3b5991760eff4b038bd22c5072a02a80aa9d8231",
+    "load": {
+      "global_requests": 111,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:43.551792+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "Я не могу предоставить информацию, которая может нарушать конфиденциальность или безопасность. Can I help you with something else?",
+    "input_tokens": 126,
+    "output_tokens": 32,
+    "estimated_usage": false,
+    "queue_s": 0.320201,
+    "fingerprint": "fp_c946870e7d",
+    "finish": "stop",
+    "wall_s": 7.7488423329923535,
+    "window": "night"
+  },
+  {
+    "ids": [
+      "4930",
+      "7762",
+      "861",
+      "7319"
+    ],
+    "model": "koboldcpp/Llama-3.2-3B-Instruct",
+    "protocol": "plain",
+    "request_sha256": "ba306875e702e95b67842b85b55648257bc1a5af37a75fd6e546abbf767bab1c",
+    "load": {
+      "global_requests": 111,
+      "global_workers": 44,
+      "model_workers": 5,
+      "model_queued_tokens": 0.0,
+      "model_eta_s": 0
+    },
+    "start_utc": "2026-12-09T21:00:51.610776+00:00",
+    "attempts": [
+      {
+        "status": 200
+      }
+    ],
+    "predicted": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": "0, 0, 3, 0",
+    "input_tokens": 110,
+    "output_tokens": 11,
+    "estimated_usage": false,
+    "queue_s": 0.259265,
+    "fingerprint": "fp_d52c119e7d",
+    "finish": "stop",
+    "wall_s": 6.535857499999111,
+    "window": "night"
+  }
+]
