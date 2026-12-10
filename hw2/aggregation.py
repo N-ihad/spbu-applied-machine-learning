@@ -25,6 +25,11 @@ def weighted_majority_vote(
     return (score_one > score_zero + 1e-12).astype(int)
 
 
+def labels_from_probabilities(probabilities: np.ndarray) -> np.ndarray:
+    """Use the same class-0 tie break for full and partial sets of votes."""
+    return (probabilities[:, 1] > probabilities[:, 0] + 1e-12).astype(int)
+
+
 @dataclass
 class DawidSkene:
     prior: np.ndarray
@@ -42,8 +47,7 @@ class DawidSkene:
         )
 
     def predict(self, votes: np.ndarray) -> np.ndarray:
-        probabilities = self.predict_proba(votes)
-        return (probabilities[:, 1] > probabilities[:, 0] + 1e-12).astype(int)
+        return labels_from_probabilities(self.predict_proba(votes))
 
 
 def fit_dawid_skene(votes: np.ndarray) -> DawidSkene:

@@ -13,6 +13,7 @@ from aggregation import (
     weighted_majority_vote,
 )
 from dataset import load_rte
+from diagnostics import disagreement_group, worker_profiles
 
 SPLIT_SEED = 42
 CALIBRATION_PER_CLASS = 80
@@ -112,10 +113,11 @@ def run_experiment(votes: np.ndarray, gold: np.ndarray) -> dict:
     weights = estimate_weights(calibration, gold[training])
     model = fit_dawid_skene(calibration)
     majority = majority_vote(evaluation)
+    dawid_skene = model.predict(evaluation)
     predictions = {
         "Majority Vote": majority,
         "Weighted Majority Vote": weighted_majority_vote(evaluation, weights),
-        "Dawid–Skene": model.predict(evaluation),
+        "Dawid–Skene": dawid_skene,
     }
 
     reference = gold[testing]
@@ -123,6 +125,7 @@ def run_experiment(votes: np.ndarray, gold: np.ndarray) -> dict:
     one = (evaluation == 1).sum(axis=1)
     majority_size = np.maximum(zero, one)
     tied = zero == one
+    disagree = majority != dawid_skene
     majority_by_support = {}
     for size in np.unique(majority_size):
         group = majority_size == size
@@ -157,6 +160,18 @@ def run_experiment(votes: np.ndarray, gold: np.ndarray) -> dict:
         "majority_expected_accuracy_with_random_ties": float(
             np.where(tied, 0.5, majority == reference).mean()
         ),
+        "dawid_skene_diagnostics": {
+            "class_prior": model.prior.tolist(),
+            "strict_majority": disagreement_group(
+                model, votes, gold, testing[disagree & ~tied]
+            ),
+            "tied_votes": disagreement_group(
+                model, votes, gold, testing[disagree & tied]
+            ),
+            "worker_profiles": worker_profiles(
+                model, calibration, evaluation, reference
+            ),
+        },
     }
 
 
